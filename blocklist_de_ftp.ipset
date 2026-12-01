@@ -10,15 +10,15 @@
 # Maintainer      : Blocklist.de
 # Maintainer URL  : https://www.blocklist.de/
 # List source URL : http://lists.blocklist.de/lists/ftp.txt
-# Source File Date: Tue Dec  1 06:24:06 UTC 2026
+# Source File Date: Tue Dec  1 09:24:07 UTC 2026
 #
 # Category        : attacks
-# Version         : 116127
+# Version         : 116128
 #
-# This File Date  : Tue Dec  1 06:44:16 UTC 2026
+# This File Date  : Tue Dec  1 09:37:19 UTC 2026
 # Update Frequency: 15 mins 
 # Aggregation     : none
-# Entries         : 48 unique IPs
+# Entries         : 50 unique IPs
 #
 # Full list analysis, including geolocation map, history,
 # retention policy, overlaps with other lists, etc.
@@ -30,19 +30,20 @@
 # Processed with FireHOL's iprange
 #
 5.2.124.162
+5.189.143.181
 13.221.110.72
 13.222.186.22
 31.171.155.10
 34.53.201.24
 35.210.7.122
 35.210.136.132
-36.103.243.179
 39.103.169.109
 41.204.236.202
 43.99.30.45
 43.100.92.250
 46.101.72.17
 47.184.58.103
+47.251.89.124
 49.115.122.21
 54.145.62.66
 77.197.252.158
@@ -71,9 +72,10 @@
 163.52.135.28
 165.84.132.184
 182.92.135.224
-182.92.191.123
 182.92.204.124
 185.193.206.21
 192.162.210.112
+196.203.63.80
 206.189.63.208
+207.148.134.251
 211.237.21.190
