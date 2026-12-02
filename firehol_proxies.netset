@@ -11,15 +11,15 @@
 # Maintainer      : FireHOL
 # Maintainer URL  : http://iplists.firehol.org/
 # List source URL : 
-# Source File Date: Wed Dec  2 06:56:03 UTC 2026
+# Source File Date: Wed Dec  2 09:31:04 UTC 2026
 #
 # Category        : anonymizers
-# Version         : 200203
+# Version         : 200204
 #
-# This File Date  : Wed Dec  2 06:57:56 UTC 2026
+# This File Date  : Wed Dec  2 09:33:43 UTC 2026
 # Update Frequency: 1 min 
 # Aggregation     : none
-# Entries         : 2617368 subnets, 3536930 unique IPs
+# Entries         : 2617369 subnets, 3536930 unique IPs
 #
 # Full list analysis, including geolocation map, history,
 # retention policy, overlaps with other lists, etc.
@@ -601788,6 +601788,8 @@
 38.188.46.28
 38.188.48.65
 38.188.48.73
+38.188.49.193
+38.188.49.195
 38.188.52.210
 38.188.63.111
 38.188.63.115
@@ -1614213,7 +1614215,7 @@
 104.218.165.242
 104.218.166.164
 104.218.199.8
-104.218.199.16/31
+104.218.199.16
 104.218.199.26
 104.218.199.61
 104.218.199.74
@@ -2700755,7 +2700757,6 @@
 202.150.9.249
 202.150.9.250
 202.150.9.254
-202.150.89.243
 202.150.89.245
 202.150.134.202
 202.150.141.98
