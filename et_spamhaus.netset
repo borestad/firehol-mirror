@@ -9,15 +9,15 @@
 # Maintainer      : Emerging Threats
 # Maintainer URL  : http://www.emergingthreats.net/
 # List source URL : http://rules.emergingthreats.net/fwrules/emerging-PIX-DROP.rules
-# Source File Date: Fri Dec  4 05:30:01 UTC 2026
+# Source File Date: Mon Dec  7 05:30:01 UTC 2026
 #
 # Category        : attacks
-# Version         : 1011
+# Version         : 1012
 #
-# This File Date  : Sat Dec  5 08:56:12 UTC 2026
+# This File Date  : Tue Dec  8 07:32:11 UTC 2026
 # Update Frequency: 12 hours 
 # Aggregation     : none
-# Entries         : 1482 subnets, 15112448 unique IPs
+# Entries         : 1481 subnets, 15113728 unique IPs
 #
 # Full list analysis, including geolocation map, history,
 # retention policy, overlaps with other lists, etc.
@@ -68,6 +68,7 @@
 23.147.156.0/24
 23.147.164.0/24
 23.148.144.0/24
+23.148.146.0/24
 23.164.152.0/23
 23.172.112.0/24
 23.176.184.0/24
@@ -93,7 +94,6 @@
 31.57.184.0/23
 31.59.163.0/24
 31.76.32.0/24
-31.76.118.0/24
 31.129.49.0/24
 31.217.252.0/24
 31.222.236.0/24
@@ -1071,7 +1071,7 @@
 192.251.231.0/24
 192.252.16.0/20
 192.252.176.0/20
-192.253.240.0/20
+192.253.224.0/19
 193.3.164.0/24
 193.24.123.0/24
 193.26.115.0/24
@@ -1103,6 +1103,7 @@
 194.85.250.0/24
 194.102.227.0/24
 194.116.236.0/24
+194.156.79.0/24
 194.180.64.0/20
 195.24.237.0/24
 195.96.32.0/19
@@ -1423,8 +1424,6 @@
 204.130.16.0/20
 204.130.134.0/24
 204.130.195.0/24
-204.140.104.0/21
-204.140.120.0/22
 204.146.240.0/20
 204.147.64.0/21
 204.147.96.0/20
