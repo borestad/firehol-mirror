@@ -11,15 +11,15 @@
 # Maintainer      : FireHOL
 # Maintainer URL  : http://iplists.firehol.org/
 # List source URL : 
-# Source File Date: Sun Dec 13 13:32:39 UTC 2026
+# Source File Date: Sun Dec 13 14:59:41 UTC 2026
 #
 # Category        : attacks
-# Version         : 61046
+# Version         : 61047
 #
-# This File Date  : Sun Dec 13 13:37:49 UTC 2026
+# This File Date  : Sun Dec 13 16:05:31 UTC 2026
 # Update Frequency: 1 min 
 # Aggregation     : none
-# Entries         : 14146 subnets, 35087 unique IPs
+# Entries         : 14136 subnets, 35332 unique IPs
 #
 # Full list analysis, including geolocation map, history,
 # retention policy, overlaps with other lists, etc.
@@ -6634,17 +6634,7 @@
 85.215.52.133
 85.215.159.4
 85.216.81.75
-85.217.140.0
-85.217.140.5
-85.217.140.10
-85.217.140.18
-85.217.140.20
-85.217.140.26
-85.217.140.31
-85.217.140.37
-85.217.140.41
-85.217.140.46
-85.217.140.51
+85.217.140.0/24
 85.217.149.1
 85.217.149.2/31
 85.217.149.5
