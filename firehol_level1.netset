@@ -12,15 +12,15 @@
 # Maintainer      : FireHOL
 # Maintainer URL  : http://iplists.firehol.org/
 # List source URL : 
-# Source File Date: Mon Dec 14 07:59:39 UTC 2026
+# Source File Date: Mon Dec 14 16:59:46 UTC 2026
 #
 # Category        : attacks
-# Version         : 33288
+# Version         : 33289
 #
-# This File Date  : Mon Dec 14 08:45:35 UTC 2026
+# This File Date  : Mon Dec 14 17:29:17 UTC 2026
 # Update Frequency: 1 min 
 # Aggregation     : none
-# Entries         : 3922 subnets, 611252545 unique IPs
+# Entries         : 3921 subnets, 611252289 unique IPs
 #
 # Full list analysis, including geolocation map, history,
 # retention policy, overlaps with other lists, etc.
@@ -501,7 +501,6 @@
 94.26.88.0/24
 94.26.105.0/24
 94.26.106.0/24
-94.74.164.0/24
 94.154.40.0/24
 94.154.43.0/24
 94.154.46.0/24
