@@ -10,15 +10,15 @@
 # Maintainer      : Blocklist.de
 # Maintainer URL  : https://www.blocklist.de/
 # List source URL : http://lists.blocklist.de/lists/ftp.txt
-# Source File Date: Tue Dec 15 16:42:08 UTC 2026
+# Source File Date: Tue Dec 15 19:54:07 UTC 2026
 #
 # Category        : attacks
-# Version         : 116252
+# Version         : 116253
 #
-# This File Date  : Tue Dec 15 16:58:19 UTC 2026
+# This File Date  : Tue Dec 15 20:00:38 UTC 2026
 # Update Frequency: 15 mins 
 # Aggregation     : none
-# Entries         : 67 unique IPs
+# Entries         : 70 unique IPs
 #
 # Full list analysis, including geolocation map, history,
 # retention policy, overlaps with other lists, etc.
@@ -30,6 +30,7 @@
 # Processed with FireHOL's iprange
 #
 5.2.124.162
+5.252.96.184
 20.194.27.227
 34.229.17.167
 35.210.21.227
@@ -40,6 +41,8 @@
 36.139.212.195
 36.153.110.30
 41.204.236.202
+43.100.57.229
+43.167.10.63
 44.202.249.214
 45.138.12.222
 45.152.65.39
@@ -57,8 +60,6 @@
 101.231.133.210
 103.112.5.35
 103.147.159.196
-104.131.86.63
-104.248.24.135
 104.248.170.79
 106.240.1.44
 111.228.15.51
@@ -69,6 +70,7 @@
 120.26.0.135
 120.27.122.227
 121.148.71.200
+123.180.188.162
 129.221.138.77
 129.221.149.227
 129.221.185.205
@@ -76,6 +78,7 @@
 134.185.90.15
 157.230.35.175
 157.245.108.6
+161.118.217.85
 161.118.247.107
 165.22.117.52
 165.227.239.238
@@ -87,12 +90,12 @@
 182.92.149.81
 183.91.67.202
 183.129.148.70
+184.168.31.206
 185.91.116.133
 185.193.206.21
 188.166.154.150
+192.99.5.8
 192.253.248.223
-193.24.211.213
-202.107.164.91
 206.189.63.208
 210.209.70.129
 222.179.105.58
