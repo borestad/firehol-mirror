@@ -10,15 +10,15 @@
 # Maintainer      : Spamhaus.org
 # Maintainer URL  : http://www.spamhaus.org/
 # List source URL : http://www.spamhaus.org/drop/drop.txt
-# Source File Date: Tue Dec 22 15:10:44 UTC 2026
+# Source File Date: Sun Dec 27 13:18:09 UTC 2026
 #
 # Category        : reputation
-# Version         : 1461
+# Version         : 1462
 #
-# This File Date  : Wed Dec 23 02:28:13 UTC 2026
+# This File Date  : Sun Dec 27 20:36:19 UTC 2026
 # Update Frequency: 12 hours 
 # Aggregation     : none
-# Entries         : 1487 subnets, 15122688 unique IPs
+# Entries         : 1486 subnets, 15122432 unique IPs
 #
 # Full list analysis, including geolocation map, history,
 # retention policy, overlaps with other lists, etc.
@@ -453,7 +453,6 @@
 95.129.80.0/21
 95.155.168.0/22
 95.155.174.0/23
-95.164.131.0/24
 95.164.162.0/24
 95.169.180.0/24
 96.31.94.0/24
